@@ -66,12 +66,12 @@ Public Class frmSummary
 
         End If
 
-        Dim decTotalPayment As Decimal = 0D
-        Dim decTotalReceipt As Decimal = 0D
-        Dim decTotalAll As Decimal = 0D
+        Dim decTotalPayment As Decimal
+        Dim decTotalReceipt As Decimal
+        Dim decTotalAll As Decimal
 
-        Dim intReceiptCount As Integer = 0
-        Dim intPaymentCount As Integer = 0
+        Dim intReceiptCount As Integer
+        Dim intPaymentCount As Integer
         Dim intTotalCount As Integer = chkLstTransaction.CheckedItems.Count
 
         Dim decMaxReceipt As Decimal = Decimal.MinValue
@@ -84,6 +84,7 @@ Public Class frmSummary
         Dim intIndex As Integer = 0
 
         Do Until intIndex >= chkLstTransaction.CheckedItems.Count
+            intIndex += 1
 
             Dim strItem As String = chkLstTransaction.CheckedItems(intIndex).ToString()
             Dim decAmount As Decimal = 0D
@@ -107,14 +108,14 @@ Public Class frmSummary
             decTotalAll += decAmount
             If decAmount > decMaxAll Then decMaxAll = decAmount
             If decAmount < decMinAll Then decMinAll = decAmount
-            If strItem.Contains("receipt") Then
+            If strItem.Contains("Receipt") Then
                 decTotalReceipt += decAmount
                 intReceiptCount += 1
 
                 If decAmount > decMaxReceipt Then decMaxReceipt = decAmount
                 If decAmount < decMinReceipt Then decMinReceipt = decAmount
 
-            ElseIf strItem.Contains("payment") Then
+            ElseIf strItem.Contains("Payment") Then
                 decTotalPayment += decAmount
                 intPaymentCount += 1
 
@@ -151,7 +152,8 @@ Public Class frmSummary
         ElseIf decClosingBalance = decOpeningbalance Then
             lblStatusAmount.Text = "AVERAGE (Balanced)"
             lblStatusAmount.ForeColor = Color.Blue
-        Else lblStatusAmount.Text = "BAD (Deficit)"
+        Else
+            lblStatusAmount.Text = "BAD (Deficit)"
             lblStatusAmount.ForeColor = Color.Red
         End If
 

@@ -193,7 +193,7 @@ Partial Class frmSummary
         Me.chkLstTransaction.FormattingEnabled = True
         Me.chkLstTransaction.Location = New System.Drawing.Point(59, 93)
         Me.chkLstTransaction.Name = "chkLstTransaction"
-        Me.chkLstTransaction.Size = New System.Drawing.Size(145, 208)
+        Me.chkLstTransaction.Size = New System.Drawing.Size(148, 208)
         Me.chkLstTransaction.TabIndex = 17
         '
         'lblStatusAmount

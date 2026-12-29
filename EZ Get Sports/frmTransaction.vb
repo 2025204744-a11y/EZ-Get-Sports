@@ -40,16 +40,19 @@ Public Class frmTransaction
 
                 If decAmount > 0 Then
                     If radReceipt.Checked = True Then
-                        decTotalReceipts = decTotalReceipts + decAmount
+                    decTotalReceipts = decTotalReceipts + decAmount
+                    strType = "Receipt"
 
-                    ElseIf radPayment.Checked = True Then
-                        decTotalPayments = decTotalPayments + decAmount
+                ElseIf radPayment.Checked = True Then
+                    decTotalPayments = decTotalPayments + decAmount
+                    strType = "Payment"
 
 
-                    Else
-                        MsgBox("Please Choose a Button", , "Input Error")
+                Else
+                    MsgBox("Please Choose a Button", , "Input Error")
+                    Exit Sub
 
-                    End If
+                End If
 
                     intTransactionCount = intTransactionCount + 1
                     lblAmountReceipt.Text = decTotalReceipts.ToString("c")
