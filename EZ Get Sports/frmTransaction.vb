@@ -88,7 +88,7 @@ Public Class frmTransaction
 
     End Sub
 
-    Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
+    Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click, btnClear.Click
         txtDescription.Clear()
         txtAmount.Clear()
         txtDescription.Focus()
