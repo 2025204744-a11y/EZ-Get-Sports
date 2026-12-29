@@ -8,7 +8,7 @@
     End Sub
 
     Private Sub btnSummary_Click(sender As Object, e As EventArgs) Handles btnSummary.Click
-        frmPettyCash.Show()
+        frmSummary.Show()
         Hide()
     End Sub
 

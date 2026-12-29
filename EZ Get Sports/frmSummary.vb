@@ -1,5 +1,9 @@
 ﻿Public Class frmSummary
-    Private Sub frmPettyCash_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
+    Private Sub frmSummary_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
         Application.Exit()
+    End Sub
+
+
+
     End Sub
 End Class
