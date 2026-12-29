@@ -84,9 +84,9 @@ Public Class frmSummary
         Dim intIndex As Integer = 0
 
         Do Until intIndex >= chkLstTransaction.CheckedItems.Count
-            intIndex += 1
 
             Dim strItem As String = chkLstTransaction.CheckedItems(intIndex).ToString()
+
             Dim decAmount As Decimal = 0D
 
 
@@ -108,7 +108,8 @@ Public Class frmSummary
             decTotalAll += decAmount
             If decAmount > decMaxAll Then decMaxAll = decAmount
             If decAmount < decMinAll Then decMinAll = decAmount
-            If strItem.Contains("Receipt") Then
+
+            If strItem.ToLower().Contains("Receipt") Then
                 decTotalReceipt += decAmount
                 intReceiptCount += 1
 
@@ -123,6 +124,7 @@ Public Class frmSummary
                 If decAmount < decMinPayment Then decMinPayment = decAmount
 
             End If
+            intIndex += 1
 
         Loop
 
@@ -132,19 +134,23 @@ Public Class frmSummary
 
         Dim decClosingBalance As Decimal = decOpeningbalance + decTotalReceipt - decTotalPayment
 
-        lblTotalPayment.Text = "RM" & decTotalPayment.ToString("N2")
-        lblTotalReceipt.Text = "RM" & decTotalReceipt.ToString("N2")
-        lblTotalAll.Text = "RM" & decTotalAll.ToString("N2")
+        lblTotalPayment.Text = "RM" & decTotalPayment.ToString("C")
+        lblTotalReceipt.Text = "RM" & decTotalReceipt.ToString("C")
+        lblTotalAll.Text = "RM" & decTotalAll.ToString("C")
 
-        lblAveragePayment.Text = "RM" & decAvgPayment.ToString("N2")
-        lblAverageReceipt.Text = "RM" & decAvgReceipt.ToString("N2")
-        lblAverageAll.Text = "RM" & decAvgAll.ToString("N2")
+        lblAveragePayment.Text = "RM" & decAvgPayment.ToString("C")
+        lblAverageReceipt.Text = "RM" & decAvgReceipt.ToString("C")
+        lblAverageAll.Text = "RM" & decAvgAll.ToString("C")
 
-        lblMaxPayment.Text = If(intPaymentCount > 0, "RM" & decMaxPayment.ToString("N2"), "RM0.00")
-        lblMaxReceipt.Text = If(intReceiptCount > 0, "RM" & decMaxReceipt.ToString("N2"), "RM0.00")
-        lblMaxAll.Text = "RM" & decMaxAll.ToString("N2")
+        lblMaxPayment.Text = If(intPaymentCount > 0, "RM" & decMaxPayment.ToString("C"), "RM0.00")
+        lblMaxReceipt.Text = If(intReceiptCount > 0, "RM" & decMaxReceipt.ToString("C"), "RM0.00")
 
-        lblClosingAmount.Text = "RM" & decClosingBalance.ToString("N2")
+        lblMinPayment.Text = If(intPaymentCount > 0, "RM" & decMinPayment.ToString("C"), "RM0.00")
+        lblMinReceipt.Text = If(intReceiptCount > 0, "RM" & decMinReceipt.ToString("C"), "RM0.00")
+        lblMinAll.Text = "RM" & decMinAll.ToString("N2")
+        lblMaxAll.Text = "RM" & decMaxAll.ToString("C")
+
+        lblClosingAmount.Text = "RM" & decClosingBalance.ToString("C")
 
         If decClosingBalance > decOpeningbalance Then
             lblStatusAmount.Text = "GOOD (Surplus)"
