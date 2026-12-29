@@ -49,7 +49,6 @@
                 txtDescription.Clear()
                 txtAmount.Clear()
                 txtDescription.Focus()
-                txtAmount.Focus()
 
             Else
                 MsgBox("Please Enter a Positive Number", MsgBoxStyle.Exclamation, "Input Error")
