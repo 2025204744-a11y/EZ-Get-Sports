@@ -54,7 +54,7 @@ Public Class frmTransaction
 
                 End If
 
-                    intTransactionCount = intTransactionCount + 1
+                intTransactionCount = intTransactionCount + 1
                     lblAmountReceipt.Text = decTotalReceipts.ToString("c")
                     lblAmountPayment.Text = decTotalPayments.ToString("c")
                 lblAmountTotalTransaction.Text = intTransactionCount.ToString()
