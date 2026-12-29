@@ -86,10 +86,10 @@
     <Compile Include="frmMenu.vb">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmPettyCash.Designer.vb">
-      <DependentUpon>frmPettyCash.vb</DependentUpon>
+    <Compile Include="frmSummary.Designer.vb">
+      <DependentUpon>frmSummary.vb</DependentUpon>
     </Compile>
-    <Compile Include="frmPettyCash.vb">
+    <Compile Include="frmSummary.vb">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmTransaction.Designer.vb">
@@ -122,8 +122,8 @@
     <EmbeddedResource Include="frmMenu.resx">
       <DependentUpon>frmMenu.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmPettyCash.resx">
-      <DependentUpon>frmPettyCash.vb</DependentUpon>
+    <EmbeddedResource Include="frmSummary.resx">
+      <DependentUpon>frmSummary.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmTransaction.resx">
       <DependentUpon>frmTransaction.vb</DependentUpon>
