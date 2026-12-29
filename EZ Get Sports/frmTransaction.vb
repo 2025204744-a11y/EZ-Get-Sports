@@ -5,6 +5,7 @@ Public Class frmTransaction
     Dim decTotalReceipts As Decimal
     Dim decTotalPayments As Decimal
     Dim intTransactionCount As Integer
+    Dim strType As String = ""
     Private Sub frmTransaction_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
         Application.Exit()
     End Sub
@@ -53,9 +54,13 @@ Public Class frmTransaction
                     intTransactionCount = intTransactionCount + 1
                     lblAmountReceipt.Text = decTotalReceipts.ToString("c")
                     lblAmountPayment.Text = decTotalPayments.ToString("c")
-                    lblAmountTotalTransaction.Text = intTransactionCount.ToString()
+                lblAmountTotalTransaction.Text = intTransactionCount.ToString()
 
-                    txtDescription.Clear()
+                Dim strEntry As String = strDescription & " - RM" & decAmount.ToString("N2") & " (" & strType & ")"
+                frmSummary.chkLstTransaction.Items.Add(strEntry)
+
+
+                txtDescription.Clear()
                     txtAmount.Clear()
                     txtDescription.Focus()
 

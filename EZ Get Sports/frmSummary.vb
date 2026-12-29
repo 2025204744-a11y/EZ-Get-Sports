@@ -1,9 +1,164 @@
-﻿Public Class frmSummary
+﻿Imports System.Runtime.InteropServices
+Imports System.Security.Cryptography
+
+Public Class frmSummary
+
+    Const decOpeningbalance = 5000D
+
+
     Private Sub frmSummary_FormClosing(sender As Object, e As FormClosingEventArgs) Handles MyBase.FormClosing
         Application.Exit()
     End Sub
 
 
 
+
+
+    Private Sub CheckedListBox1_SelectedIndexChanged(sender As Object, e As EventArgs) Handles chkLstTransaction.SelectedIndexChanged, chkLstTransaction.SelectedIndexChanged
+
+    End Sub
+
+    Private Sub frmSummary_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
+        lblTotalPayment.Text = " RM0.00 "
+        lblAveragePayment.Text = " RM0.00 "
+        lblMaxPayment.Text = " RM0.00 "
+        lblMinPayment.Text = " RM0.00 "
+        lblClosingAmount.Text = " RM0.00 "
+        lblStatusAmount.Text = ""
+        lblTotalReceipt.Text = " RM0.00 "
+        lblAverageReceipt.Text = " RM0.00 "
+        lblMaxReceipt.Text = " RM0.00 "
+        lblMinReceipt.Text = " RM0.00 "
+        lblTotalAll.Text = " RM0.00 "
+        lblAverageAll.Text = " RM0.00 "
+        lblMaxAll.Text = " RM0.00 "
+        lblMinAll.Text = " RM0.00 "
+
+    End Sub
+
+
+    Private Sub btnClear_Click(sender As Object, e As EventArgs) Handles btnClear.Click
+
+        lblTotalPayment.Text = " RM0.00 "
+        lblAveragePayment.Text = " RM0.00 "
+        lblMaxPayment.Text = " RM0.00 "
+        lblMinPayment.Text = " RM0.00 "
+        lblClosingAmount.Text = " RM0.00 "
+        lblStatusAmount.Text = ""
+        lblTotalReceipt.Text = " RM0.00 "
+        lblAverageReceipt.Text = " RM0.00 "
+        lblMaxReceipt.Text = " RM0.00 "
+        lblMinReceipt.Text = " RM0.00 "
+        lblTotalAll.Text = " RM0.00 "
+        lblAverageAll.Text = " RM0.00 "
+        lblMaxAll.Text = " RM0.00 "
+        lblMinAll.Text = " RM0.00 "
+
+    End Sub
+
+
+    Private Sub btnGenerate_Click(sender As Object, e As EventArgs) Handles btnGenerate.Click
+
+        If chkLstTransaction.CheckedItems.Count = 0 Then
+            MsgBox("Please tick at least one transaction in the list to calculate.", MsgBoxStyle.Information, "No Selection")
+            Exit Sub
+
+        End If
+
+        Dim decTotalPayment As Decimal = 0D
+        Dim decTotalReceipt As Decimal = 0D
+        Dim decTotalAll As Decimal = 0D
+
+        Dim intReceiptCount As Integer = 0
+        Dim intPaymentCount As Integer = 0
+        Dim intTotalCount As Integer = chkLstTransaction.CheckedItems.Count
+
+        Dim decMaxReceipt As Decimal = Decimal.MinValue
+        Dim decMinReceipt As Decimal = Decimal.MaxValue
+        Dim decMaxPayment As Decimal = Decimal.MinValue
+        Dim decMinPayment As Decimal = Decimal.MaxValue
+        Dim decMaxAll As Decimal = Decimal.MinValue
+        Dim decMinAll As Decimal = Decimal.MaxValue
+
+        Dim intIndex As Integer = 0
+
+        Do Until intIndex >= chkLstTransaction.CheckedItems.Count
+
+            Dim strItem As String = chkLstTransaction.CheckedItems(intIndex).ToString()
+            Dim decAmount As Decimal = 0D
+
+
+            If strItem.Contains("RM") Then
+                Dim intRmIndex As Integer = strItem.IndexOf("RM")
+                Dim intSpaceIndex As Integer = strItem.IndexOf(" ", intRmIndex)
+                Dim strAmountText As String = ""
+
+                If intSpaceIndex > -1 Then
+                    strAmountText = strItem.Substring(intRmIndex + 2, intSpaceIndex - (intRmIndex + 2)).Trim()
+
+                Else
+                    strAmountText = strItem.Substring(intRmIndex + 2).Trim()
+                End If
+
+                Decimal.TryParse(strAmountText, decAmount)
+            End If
+
+            decTotalAll += decAmount
+            If decAmount > decMaxAll Then decMaxAll = decAmount
+            If decAmount < decMinAll Then decMinAll = decAmount
+            If strItem.Contains("receipt") Then
+                decTotalReceipt += decAmount
+                intReceiptCount += 1
+
+                If decAmount > decMaxReceipt Then decMaxReceipt = decAmount
+                If decAmount < decMinReceipt Then decMinReceipt = decAmount
+
+            ElseIf strItem.Contains("payment") Then
+                decTotalPayment += decAmount
+                intPaymentCount += 1
+
+                If decAmount > decMaxPayment Then decMaxPayment = decAmount
+                If decAmount < decMinPayment Then decMinPayment = decAmount
+
+            End If
+
+        Loop
+
+        Dim decAvgReceipt As Decimal = If(intReceiptCount > 0, decTotalReceipt / intReceiptCount, 0D)
+        Dim decAvgPayment As Decimal = If(intPaymentCount > 0, decTotalPayment / intPaymentCount, 0D)
+        Dim decAvgAll As Decimal = If(intTotalCount > 0, decTotalAll / intTotalCount, 0D)
+
+        Dim decClosingBalance As Decimal = decOpeningbalance + decTotalReceipt - decTotalPayment
+
+        lblTotalPayment.Text = "RM" & decTotalPayment.ToString("N2")
+        lblTotalReceipt.Text = "RM" & decTotalReceipt.ToString("N2")
+        lblTotalAll.Text = "RM" & decTotalAll.ToString("N2")
+
+        lblAveragePayment.Text = "RM" & decAvgPayment.ToString("N2")
+        lblAverageReceipt.Text = "RM" & decAvgReceipt.ToString("N2")
+        lblAverageAll.Text = "RM" & decAvgAll.ToString("N2")
+
+        lblMaxPayment.Text = If(intPaymentCount > 0, "RM" & decMaxPayment.ToString("N2"), "RM0.00")
+        lblMaxReceipt.Text = If(intReceiptCount > 0, "RM" & decMaxReceipt.ToString("N2"), "RM0.00")
+        lblMaxAll.Text = "RM" & decMaxAll.ToString("N2")
+
+        lblClosingAmount.Text = "RM" & decClosingBalance.ToString("N2")
+
+        If decClosingBalance > decOpeningbalance Then
+            lblStatusAmount.Text = "GOOD (Surplus)"
+            lblStatusAmount.ForeColor = Color.Green
+        ElseIf decClosingBalance = decOpeningbalance Then
+            lblStatusAmount.Text = "AVERAGE (Balanced)"
+            lblStatusAmount.ForeColor = Color.Blue
+        Else lblStatusAmount.Text = "BAD (Deficit)"
+            lblStatusAmount.ForeColor = Color.Red
+        End If
+
+    End Sub
+
+    Private Sub btnMenu_Click(sender As Object, e As EventArgs) Handles btnMenu.Click
+        frmMenu.Show()
+        Me.Hide()
     End Sub
 End Class
