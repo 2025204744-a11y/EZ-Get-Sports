@@ -125,24 +125,24 @@ Public Class frmSummary
         Dim decAvgAll As Decimal = If(intTotalCount > 0, decTotalAll / intTotalCount, 0D)
 
         Dim decClosingBalance As Decimal = decOpeningbalance + decTotalReceipt - decTotalPayment
+        decTotalPayment.ToString("C")
+        lblTotalReceipt.Text = decTotalReceipt.ToString("C")
+        lblTotalPayment.Text = decTotalPayment.ToString("C")
+        lblTotalAll.Text = decTotalAll.ToString("C")
 
-        lblTotalPayment.Text = "RM" & decTotalPayment.ToString("C")
-        lblTotalReceipt.Text = "RM" & decTotalReceipt.ToString("C")
-        lblTotalAll.Text = "RM" & decTotalAll.ToString("C")
+        lblAveragePayment.Text = decAvgPayment.ToString("C")
+        lblAverageReceipt.Text = decAvgReceipt.ToString("C")
+        lblAverageAll.Text = decAvgAll.ToString("C")
 
-        lblAveragePayment.Text = "RM" & decAvgPayment.ToString("C")
-        lblAverageReceipt.Text = "RM" & decAvgReceipt.ToString("C")
-        lblAverageAll.Text = "RM" & decAvgAll.ToString("C")
+        lblMaxPayment.Text = If(intPaymentCount > 0, decMaxPayment.ToString("C"), "RM0.00")
+        lblMaxReceipt.Text = If(intReceiptCount > 0, decMaxReceipt.ToString("C"), "RM0.00")
 
-        lblMaxPayment.Text = If(intPaymentCount > 0, "RM" & decMaxPayment.ToString("C"), "RM0.00")
-        lblMaxReceipt.Text = If(intReceiptCount > 0, "RM" & decMaxReceipt.ToString("C"), "RM0.00")
+        lblMinPayment.Text = If(intPaymentCount > 0, decMinPayment.ToString("C"), "RM0.00")
+        lblMinReceipt.Text = If(intReceiptCount > 0, decMinReceipt.ToString("C"), "RM0.00")
+        lblMinAll.Text = decMinAll.ToString("C")
+        lblMaxAll.Text = decMaxAll.ToString("C")
 
-        lblMinPayment.Text = If(intPaymentCount > 0, "RM" & decMinPayment.ToString("C"), "RM0.00")
-        lblMinReceipt.Text = If(intReceiptCount > 0, "RM" & decMinReceipt.ToString("C"), "RM0.00")
-        lblMinAll.Text = "RM" & decMinAll.ToString("N2")
-        lblMaxAll.Text = "RM" & decMaxAll.ToString("C")
-
-        lblClosingAmount.Text = "RM" & decClosingBalance.ToString("C")
+        lblClosingAmount.Text = decClosingBalance.ToString("C")
 
         If decClosingBalance > decOpeningbalance Then
             lblStatusAmount.Text = "GOOD (Surplus)"

@@ -55,143 +55,168 @@ Partial Class frmSummary
         'lblTransactionSummary
         '
         Me.lblTransactionSummary.AutoSize = True
-        Me.lblTransactionSummary.Location = New System.Drawing.Point(56, 53)
+        Me.lblTransactionSummary.Font = New System.Drawing.Font("Segoe UI", 10.8!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTransactionSummary.Location = New System.Drawing.Point(35, 48)
         Me.lblTransactionSummary.Name = "lblTransactionSummary"
-        Me.lblTransactionSummary.Size = New System.Drawing.Size(138, 16)
+        Me.lblTransactionSummary.Size = New System.Drawing.Size(197, 25)
         Me.lblTransactionSummary.TabIndex = 0
         Me.lblTransactionSummary.Text = "Transaction Summary"
         '
         'lblTotal
         '
         Me.lblTotal.AutoSize = True
-        Me.lblTotal.Location = New System.Drawing.Point(303, 88)
+        Me.lblTotal.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotal.Location = New System.Drawing.Point(333, 90)
         Me.lblTotal.Name = "lblTotal"
-        Me.lblTotal.Size = New System.Drawing.Size(86, 16)
+        Me.lblTotal.Size = New System.Drawing.Size(113, 23)
         Me.lblTotal.TabIndex = 3
         Me.lblTotal.Text = "Total Amount"
         '
         'lblAverage
         '
         Me.lblAverage.AutoSize = True
-        Me.lblAverage.Location = New System.Drawing.Point(303, 131)
+        Me.lblAverage.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblAverage.Location = New System.Drawing.Point(333, 133)
         Me.lblAverage.Name = "lblAverage"
-        Me.lblAverage.Size = New System.Drawing.Size(107, 16)
+        Me.lblAverage.Size = New System.Drawing.Size(140, 23)
         Me.lblAverage.TabIndex = 4
         Me.lblAverage.Text = "Average Amount"
         '
         'lblMax
         '
         Me.lblMax.AutoSize = True
-        Me.lblMax.Location = New System.Drawing.Point(303, 173)
+        Me.lblMax.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMax.Location = New System.Drawing.Point(333, 175)
         Me.lblMax.Name = "lblMax"
-        Me.lblMax.Size = New System.Drawing.Size(89, 16)
+        Me.lblMax.Size = New System.Drawing.Size(120, 23)
         Me.lblMax.TabIndex = 5
         Me.lblMax.Text = "Highest (Max)"
         '
         'lblMin
         '
         Me.lblMin.AutoSize = True
-        Me.lblMin.Location = New System.Drawing.Point(303, 215)
+        Me.lblMin.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMin.Location = New System.Drawing.Point(333, 217)
         Me.lblMin.Name = "lblMin"
-        Me.lblMin.Size = New System.Drawing.Size(81, 16)
+        Me.lblMin.Size = New System.Drawing.Size(110, 23)
         Me.lblMin.TabIndex = 6
         Me.lblMin.Text = "Lowest (Min)"
         '
         'lblClosing
         '
         Me.lblClosing.AutoSize = True
-        Me.lblClosing.Location = New System.Drawing.Point(303, 253)
+        Me.lblClosing.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblClosing.Location = New System.Drawing.Point(332, 282)
         Me.lblClosing.Name = "lblClosing"
-        Me.lblClosing.Size = New System.Drawing.Size(105, 16)
+        Me.lblClosing.Size = New System.Drawing.Size(130, 23)
         Me.lblClosing.TabIndex = 7
         Me.lblClosing.Text = "Closing Balance"
         '
         'lblTotalPayment
         '
         Me.lblTotalPayment.AutoSize = True
-        Me.lblTotalPayment.Location = New System.Drawing.Point(622, 88)
+        Me.lblTotalPayment.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotalPayment.Location = New System.Drawing.Point(637, 90)
         Me.lblTotalPayment.Name = "lblTotalPayment"
-        Me.lblTotalPayment.Size = New System.Drawing.Size(63, 16)
+        Me.lblTotalPayment.Size = New System.Drawing.Size(86, 23)
         Me.lblTotalPayment.TabIndex = 8
         Me.lblTotalPayment.Text = "RMXX.XX"
+        Me.lblTotalPayment.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblAveragePayment
         '
         Me.lblAveragePayment.AutoSize = True
-        Me.lblAveragePayment.Location = New System.Drawing.Point(622, 131)
+        Me.lblAveragePayment.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblAveragePayment.Location = New System.Drawing.Point(637, 133)
         Me.lblAveragePayment.Name = "lblAveragePayment"
-        Me.lblAveragePayment.Size = New System.Drawing.Size(63, 16)
+        Me.lblAveragePayment.Size = New System.Drawing.Size(86, 23)
         Me.lblAveragePayment.TabIndex = 9
         Me.lblAveragePayment.Text = "RMXX.XX"
+        Me.lblAveragePayment.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMaxPayment
         '
         Me.lblMaxPayment.AutoSize = True
-        Me.lblMaxPayment.Location = New System.Drawing.Point(622, 173)
+        Me.lblMaxPayment.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMaxPayment.Location = New System.Drawing.Point(637, 175)
         Me.lblMaxPayment.Name = "lblMaxPayment"
-        Me.lblMaxPayment.Size = New System.Drawing.Size(63, 16)
+        Me.lblMaxPayment.Size = New System.Drawing.Size(86, 23)
         Me.lblMaxPayment.TabIndex = 10
         Me.lblMaxPayment.Text = "RMXX.XX"
+        Me.lblMaxPayment.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMinPayment
         '
         Me.lblMinPayment.AutoSize = True
-        Me.lblMinPayment.Location = New System.Drawing.Point(622, 215)
+        Me.lblMinPayment.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMinPayment.Location = New System.Drawing.Point(637, 217)
         Me.lblMinPayment.Name = "lblMinPayment"
-        Me.lblMinPayment.Size = New System.Drawing.Size(63, 16)
+        Me.lblMinPayment.Size = New System.Drawing.Size(86, 23)
         Me.lblMinPayment.TabIndex = 11
         Me.lblMinPayment.Text = "RMXX.XX"
+        Me.lblMinPayment.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblClosingAmount
         '
         Me.lblClosingAmount.AutoSize = True
-        Me.lblClosingAmount.Location = New System.Drawing.Point(734, 253)
+        Me.lblClosingAmount.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblClosingAmount.Location = New System.Drawing.Point(749, 282)
         Me.lblClosingAmount.Name = "lblClosingAmount"
-        Me.lblClosingAmount.Size = New System.Drawing.Size(63, 16)
+        Me.lblClosingAmount.Size = New System.Drawing.Size(86, 23)
         Me.lblClosingAmount.TabIndex = 12
         Me.lblClosingAmount.Text = "RMXX.XX"
         '
         'btnGenerate
         '
-        Me.btnGenerate.Location = New System.Drawing.Point(333, 365)
+        Me.btnGenerate.BackColor = System.Drawing.Color.MistyRose
+        Me.btnGenerate.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnGenerate.ForeColor = System.Drawing.Color.Black
+        Me.btnGenerate.Location = New System.Drawing.Point(208, 399)
         Me.btnGenerate.Name = "btnGenerate"
-        Me.btnGenerate.Size = New System.Drawing.Size(120, 25)
+        Me.btnGenerate.Size = New System.Drawing.Size(154, 32)
         Me.btnGenerate.TabIndex = 13
         Me.btnGenerate.Text = "Generate Report"
-        Me.btnGenerate.UseVisualStyleBackColor = True
+        Me.btnGenerate.UseVisualStyleBackColor = False
         '
         'btnClear
         '
+        Me.btnClear.BackColor = System.Drawing.Color.MistyRose
         Me.btnClear.DialogResult = System.Windows.Forms.DialogResult.Cancel
-        Me.btnClear.Location = New System.Drawing.Point(470, 365)
+        Me.btnClear.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnClear.ForeColor = System.Drawing.Color.Black
+        Me.btnClear.Location = New System.Drawing.Point(400, 399)
         Me.btnClear.Name = "btnClear"
-        Me.btnClear.Size = New System.Drawing.Size(120, 25)
+        Me.btnClear.Size = New System.Drawing.Size(125, 32)
         Me.btnClear.TabIndex = 14
         Me.btnClear.Text = "Clear"
-        Me.btnClear.UseVisualStyleBackColor = True
+        Me.btnClear.UseVisualStyleBackColor = False
         '
         'btnMenu
         '
-        Me.btnMenu.Location = New System.Drawing.Point(606, 365)
+        Me.btnMenu.BackColor = System.Drawing.Color.MistyRose
+        Me.btnMenu.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnMenu.ForeColor = System.Drawing.Color.Black
+        Me.btnMenu.Location = New System.Drawing.Point(563, 399)
         Me.btnMenu.Name = "btnMenu"
-        Me.btnMenu.Size = New System.Drawing.Size(120, 25)
+        Me.btnMenu.Size = New System.Drawing.Size(125, 32)
         Me.btnMenu.TabIndex = 15
         Me.btnMenu.Text = "Menu"
-        Me.btnMenu.UseVisualStyleBackColor = True
+        Me.btnMenu.UseVisualStyleBackColor = False
         '
         'lblStatus
         '
         Me.lblStatus.AutoSize = True
-        Me.lblStatus.Location = New System.Drawing.Point(303, 305)
+        Me.lblStatus.Font = New System.Drawing.Font("Segoe UI Semibold", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblStatus.Location = New System.Drawing.Point(331, 341)
         Me.lblStatus.Name = "lblStatus"
-        Me.lblStatus.Size = New System.Drawing.Size(137, 16)
+        Me.lblStatus.Size = New System.Drawing.Size(172, 23)
         Me.lblStatus.TabIndex = 16
         Me.lblStatus.Text = "Cash Balance Status: "
         '
         'chkLstTransaction
         '
         Me.chkLstTransaction.FormattingEnabled = True
-        Me.chkLstTransaction.Location = New System.Drawing.Point(12, 88)
+        Me.chkLstTransaction.Location = New System.Drawing.Point(16, 102)
         Me.chkLstTransaction.Name = "chkLstTransaction"
         Me.chkLstTransaction.Size = New System.Drawing.Size(285, 242)
         Me.chkLstTransaction.TabIndex = 17
@@ -199,108 +224,128 @@ Partial Class frmSummary
         'lblStatusAmount
         '
         Me.lblStatusAmount.AutoSize = True
-        Me.lblStatusAmount.Location = New System.Drawing.Point(528, 305)
+        Me.lblStatusAmount.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblStatusAmount.Location = New System.Drawing.Point(598, 341)
         Me.lblStatusAmount.Name = "lblStatusAmount"
-        Me.lblStatusAmount.Size = New System.Drawing.Size(146, 16)
+        Me.lblStatusAmount.Size = New System.Drawing.Size(182, 23)
         Me.lblStatusAmount.TabIndex = 18
         Me.lblStatusAmount.Text = "GOOD AVERAGE BAD"
         '
         'lblTotalReceipt
         '
         Me.lblTotalReceipt.AutoSize = True
-        Me.lblTotalReceipt.Location = New System.Drawing.Point(494, 88)
+        Me.lblTotalReceipt.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotalReceipt.Location = New System.Drawing.Point(509, 90)
         Me.lblTotalReceipt.Name = "lblTotalReceipt"
-        Me.lblTotalReceipt.Size = New System.Drawing.Size(63, 16)
+        Me.lblTotalReceipt.Size = New System.Drawing.Size(86, 23)
         Me.lblTotalReceipt.TabIndex = 19
         Me.lblTotalReceipt.Text = "RMXX.XX"
+        Me.lblTotalReceipt.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblAverageReceipt
         '
         Me.lblAverageReceipt.AutoSize = True
-        Me.lblAverageReceipt.Location = New System.Drawing.Point(494, 131)
+        Me.lblAverageReceipt.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblAverageReceipt.Location = New System.Drawing.Point(509, 133)
         Me.lblAverageReceipt.Name = "lblAverageReceipt"
-        Me.lblAverageReceipt.Size = New System.Drawing.Size(63, 16)
+        Me.lblAverageReceipt.Size = New System.Drawing.Size(86, 23)
         Me.lblAverageReceipt.TabIndex = 20
         Me.lblAverageReceipt.Text = "RMXX.XX"
+        Me.lblAverageReceipt.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMaxReceipt
         '
         Me.lblMaxReceipt.AutoSize = True
-        Me.lblMaxReceipt.Location = New System.Drawing.Point(494, 173)
+        Me.lblMaxReceipt.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMaxReceipt.Location = New System.Drawing.Point(509, 175)
         Me.lblMaxReceipt.Name = "lblMaxReceipt"
-        Me.lblMaxReceipt.Size = New System.Drawing.Size(63, 16)
+        Me.lblMaxReceipt.Size = New System.Drawing.Size(86, 23)
         Me.lblMaxReceipt.TabIndex = 21
         Me.lblMaxReceipt.Text = "RMXX.XX"
+        Me.lblMaxReceipt.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMinReceipt
         '
         Me.lblMinReceipt.AutoSize = True
-        Me.lblMinReceipt.Location = New System.Drawing.Point(494, 215)
+        Me.lblMinReceipt.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMinReceipt.Location = New System.Drawing.Point(509, 217)
         Me.lblMinReceipt.Name = "lblMinReceipt"
-        Me.lblMinReceipt.Size = New System.Drawing.Size(63, 16)
+        Me.lblMinReceipt.Size = New System.Drawing.Size(86, 23)
         Me.lblMinReceipt.TabIndex = 22
         Me.lblMinReceipt.Text = "RMXX.XX"
+        Me.lblMinReceipt.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblTotalAll
         '
         Me.lblTotalAll.AutoSize = True
-        Me.lblTotalAll.Location = New System.Drawing.Point(734, 88)
+        Me.lblTotalAll.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblTotalAll.Location = New System.Drawing.Point(749, 90)
         Me.lblTotalAll.Name = "lblTotalAll"
-        Me.lblTotalAll.Size = New System.Drawing.Size(63, 16)
+        Me.lblTotalAll.Size = New System.Drawing.Size(86, 23)
         Me.lblTotalAll.TabIndex = 23
         Me.lblTotalAll.Text = "RMXX.XX"
+        Me.lblTotalAll.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblAverageAll
         '
         Me.lblAverageAll.AutoSize = True
-        Me.lblAverageAll.Location = New System.Drawing.Point(734, 131)
+        Me.lblAverageAll.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblAverageAll.Location = New System.Drawing.Point(749, 133)
         Me.lblAverageAll.Name = "lblAverageAll"
-        Me.lblAverageAll.Size = New System.Drawing.Size(63, 16)
+        Me.lblAverageAll.Size = New System.Drawing.Size(86, 23)
         Me.lblAverageAll.TabIndex = 24
         Me.lblAverageAll.Text = "RMXX.XX"
+        Me.lblAverageAll.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMaxAll
         '
         Me.lblMaxAll.AutoSize = True
-        Me.lblMaxAll.Location = New System.Drawing.Point(734, 173)
+        Me.lblMaxAll.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMaxAll.Location = New System.Drawing.Point(749, 175)
         Me.lblMaxAll.Name = "lblMaxAll"
-        Me.lblMaxAll.Size = New System.Drawing.Size(63, 16)
+        Me.lblMaxAll.Size = New System.Drawing.Size(86, 23)
         Me.lblMaxAll.TabIndex = 25
         Me.lblMaxAll.Text = "RMXX.XX"
+        Me.lblMaxAll.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblMinAll
         '
         Me.lblMinAll.AutoSize = True
-        Me.lblMinAll.Location = New System.Drawing.Point(734, 215)
+        Me.lblMinAll.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblMinAll.Location = New System.Drawing.Point(749, 217)
         Me.lblMinAll.Name = "lblMinAll"
-        Me.lblMinAll.Size = New System.Drawing.Size(63, 16)
+        Me.lblMinAll.Size = New System.Drawing.Size(86, 23)
         Me.lblMinAll.TabIndex = 26
         Me.lblMinAll.Text = "RMXX.XX"
+        Me.lblMinAll.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         '
         'lblPayment
         '
         Me.lblPayment.AutoSize = True
-        Me.lblPayment.Location = New System.Drawing.Point(623, 48)
+        Me.lblPayment.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblPayment.Location = New System.Drawing.Point(638, 50)
         Me.lblPayment.Name = "lblPayment"
-        Me.lblPayment.Size = New System.Drawing.Size(60, 16)
+        Me.lblPayment.Size = New System.Drawing.Size(80, 23)
         Me.lblPayment.TabIndex = 27
         Me.lblPayment.Text = "Payment"
         '
         'lblReceipt
         '
         Me.lblReceipt.AutoSize = True
-        Me.lblReceipt.Location = New System.Drawing.Point(498, 48)
+        Me.lblReceipt.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblReceipt.Location = New System.Drawing.Point(513, 50)
         Me.lblReceipt.Name = "lblReceipt"
-        Me.lblReceipt.Size = New System.Drawing.Size(54, 16)
+        Me.lblReceipt.Size = New System.Drawing.Size(70, 23)
         Me.lblReceipt.TabIndex = 28
         Me.lblReceipt.Text = "Receipt"
         '
         'lblAll
         '
         Me.lblAll.AutoSize = True
-        Me.lblAll.Location = New System.Drawing.Point(754, 48)
+        Me.lblAll.Font = New System.Drawing.Font("Segoe UI", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblAll.Location = New System.Drawing.Point(769, 50)
         Me.lblAll.Name = "lblAll"
-        Me.lblAll.Size = New System.Drawing.Size(22, 16)
+        Me.lblAll.Size = New System.Drawing.Size(32, 23)
         Me.lblAll.TabIndex = 29
         Me.lblAll.Text = "All"
         '
@@ -309,9 +354,9 @@ Partial Class frmSummary
         Me.AcceptButton = Me.btnGenerate
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.LightGray
+        Me.BackColor = System.Drawing.SystemColors.ControlLight
         Me.CancelButton = Me.btnClear
-        Me.ClientSize = New System.Drawing.Size(846, 450)
+        Me.ClientSize = New System.Drawing.Size(904, 479)
         Me.Controls.Add(Me.lblAll)
         Me.Controls.Add(Me.lblReceipt)
         Me.Controls.Add(Me.lblPayment)
