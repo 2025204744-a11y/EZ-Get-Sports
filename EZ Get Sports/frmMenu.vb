@@ -18,8 +18,8 @@
     End Sub
 
     Private Sub frmMenu_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        lblOpening.Text = decOpeningBalance.ToString("c")
-        lblSafety.Text = decSafetyReserve.ToString("c")
+        lblOpening.Text = "Opening Balance " & decOpeningBalance.ToString("c")
+        lblSafety.Text = "Safety Reserve Threshold " & decSafetyReserve.ToString("c")
         lblWelcome.Text = "Welcome, admin"
     End Sub
 

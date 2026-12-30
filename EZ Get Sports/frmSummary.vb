@@ -10,14 +10,6 @@ Public Class frmSummary
         Application.Exit()
     End Sub
 
-
-
-
-
-    Private Sub CheckedListBox1_SelectedIndexChanged(sender As Object, e As EventArgs) Handles chkLstTransaction.SelectedIndexChanged, chkLstTransaction.SelectedIndexChanged
-
-    End Sub
-
     Private Sub frmSummary_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         lblTotalPayment.Text = " RM0.00 "
@@ -109,7 +101,7 @@ Public Class frmSummary
             If decAmount > decMaxAll Then decMaxAll = decAmount
             If decAmount < decMinAll Then decMinAll = decAmount
 
-            If strItem.ToLower().Contains("Receipt") Then
+            If strItem.Contains("Receipt") Then
                 decTotalReceipt += decAmount
                 intReceiptCount += 1
 
@@ -155,12 +147,12 @@ Public Class frmSummary
         If decClosingBalance > decOpeningbalance Then
             lblStatusAmount.Text = "GOOD (Surplus)"
             lblStatusAmount.ForeColor = Color.Green
-        ElseIf decClosingBalance = decOpeningbalance Then
-            lblStatusAmount.Text = "AVERAGE (Balanced)"
-            lblStatusAmount.ForeColor = Color.Blue
-        Else
+        ElseIf decClosingBalance <= 1000D Then
             lblStatusAmount.Text = "BAD (Deficit)"
             lblStatusAmount.ForeColor = Color.Red
+        Else
+            lblStatusAmount.Text = "AVERAGE (Balance)"
+            lblStatusAmount.ForeColor = Color.Blue
         End If
 
     End Sub
@@ -168,5 +160,49 @@ Public Class frmSummary
     Private Sub btnMenu_Click(sender As Object, e As EventArgs) Handles btnMenu.Click
         frmMenu.Show()
         Me.Hide()
+    End Sub
+
+    Private Sub lblReceipt_Click(sender As Object, e As EventArgs) Handles lblReceipt.Click
+
+    End Sub
+
+    Private Sub lblPayment_Click(sender As Object, e As EventArgs) Handles lblPayment.Click
+
+    End Sub
+
+    Private Sub lblAll_Click(sender As Object, e As EventArgs) Handles lblAll.Click
+
+    End Sub
+
+    Private Sub lblTotalAll_Click(sender As Object, e As EventArgs) Handles lblTotalAll.Click
+
+    End Sub
+
+    Private Sub lblAverageAll_Click(sender As Object, e As EventArgs) Handles lblAverageAll.Click
+
+    End Sub
+
+    Private Sub lblMaxAll_Click(sender As Object, e As EventArgs) Handles lblMaxAll.Click
+
+    End Sub
+
+    Private Sub lblMinAll_Click(sender As Object, e As EventArgs) Handles lblMinAll.Click
+
+    End Sub
+
+    Private Sub lblMinPayment_Click(sender As Object, e As EventArgs) Handles lblMinPayment.Click
+
+    End Sub
+
+    Private Sub lblMaxPayment_Click(sender As Object, e As EventArgs) Handles lblMaxPayment.Click
+
+    End Sub
+
+    Private Sub lblAverage_Click(sender As Object, e As EventArgs) Handles lblAverage.Click
+
+    End Sub
+
+    Private Sub lblAverageReceipt_Click(sender As Object, e As EventArgs) Handles lblAverageReceipt.Click
+
     End Sub
 End Class

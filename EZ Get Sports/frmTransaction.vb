@@ -101,4 +101,10 @@ Public Class frmTransaction
         Hide()
 
     End Sub
+
+    Private Sub btnSummary_Click(sender As Object, e As EventArgs) Handles btnSummary.Click
+        frmSummary.Show()
+        Hide()
+
+    End Sub
 End Class

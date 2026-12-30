@@ -34,7 +34,7 @@ Partial Class frmLogin
         '
         'picLogo
         '
-        Me.picLogo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.picLogo.BackColor = System.Drawing.Color.Transparent
         Me.picLogo.Image = CType(resources.GetObject("picLogo.Image"), System.Drawing.Image)
         Me.picLogo.Location = New System.Drawing.Point(285, 52)
         Me.picLogo.Name = "picLogo"
@@ -45,15 +45,18 @@ Partial Class frmLogin
         '
         'btnLogin
         '
+        Me.btnLogin.BackColor = System.Drawing.Color.DarkGoldenrod
+        Me.btnLogin.ForeColor = System.Drawing.Color.Yellow
         Me.btnLogin.Location = New System.Drawing.Point(355, 371)
         Me.btnLogin.Name = "btnLogin"
         Me.btnLogin.Size = New System.Drawing.Size(99, 31)
         Me.btnLogin.TabIndex = 1
         Me.btnLogin.Text = "Login"
-        Me.btnLogin.UseVisualStyleBackColor = True
+        Me.btnLogin.UseVisualStyleBackColor = False
         '
         'txtUsername
         '
+        Me.txtUsername.BackColor = System.Drawing.Color.DarkKhaki
         Me.txtUsername.Location = New System.Drawing.Point(415, 262)
         Me.txtUsername.Name = "txtUsername"
         Me.txtUsername.Size = New System.Drawing.Size(110, 22)
@@ -62,25 +65,32 @@ Partial Class frmLogin
         'lblUsername
         '
         Me.lblUsername.AutoSize = True
+        Me.lblUsername.BackColor = System.Drawing.Color.DarkGoldenrod
+        Me.lblUsername.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
         Me.lblUsername.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblUsername.ForeColor = System.Drawing.Color.Yellow
         Me.lblUsername.Location = New System.Drawing.Point(283, 264)
         Me.lblUsername.Name = "lblUsername"
-        Me.lblUsername.Size = New System.Drawing.Size(86, 20)
+        Me.lblUsername.Size = New System.Drawing.Size(88, 22)
         Me.lblUsername.TabIndex = 3
         Me.lblUsername.Text = "Username"
         '
         'lblPassword
         '
         Me.lblPassword.AutoSize = True
+        Me.lblPassword.BackColor = System.Drawing.Color.DarkGoldenrod
+        Me.lblPassword.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D
         Me.lblPassword.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblPassword.ForeColor = System.Drawing.Color.Yellow
         Me.lblPassword.Location = New System.Drawing.Point(283, 313)
         Me.lblPassword.Name = "lblPassword"
-        Me.lblPassword.Size = New System.Drawing.Size(83, 20)
+        Me.lblPassword.Size = New System.Drawing.Size(85, 22)
         Me.lblPassword.TabIndex = 5
         Me.lblPassword.Text = "Password"
         '
         'txtPassword
         '
+        Me.txtPassword.BackColor = System.Drawing.Color.DarkKhaki
         Me.txtPassword.Location = New System.Drawing.Point(415, 311)
         Me.txtPassword.Name = "txtPassword"
         Me.txtPassword.Size = New System.Drawing.Size(110, 22)
@@ -91,7 +101,6 @@ Partial Class frmLogin
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackgroundImage = CType(resources.GetObject("$this.BackgroundImage"), System.Drawing.Image)
-        Me.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.ClientSize = New System.Drawing.Size(809, 477)
         Me.Controls.Add(Me.lblPassword)
         Me.Controls.Add(Me.txtPassword)

@@ -64,7 +64,7 @@ Partial Class frmSummary
         'lblTotal
         '
         Me.lblTotal.AutoSize = True
-        Me.lblTotal.Location = New System.Drawing.Point(272, 93)
+        Me.lblTotal.Location = New System.Drawing.Point(303, 88)
         Me.lblTotal.Name = "lblTotal"
         Me.lblTotal.Size = New System.Drawing.Size(86, 16)
         Me.lblTotal.TabIndex = 3
@@ -73,7 +73,7 @@ Partial Class frmSummary
         'lblAverage
         '
         Me.lblAverage.AutoSize = True
-        Me.lblAverage.Location = New System.Drawing.Point(272, 136)
+        Me.lblAverage.Location = New System.Drawing.Point(303, 131)
         Me.lblAverage.Name = "lblAverage"
         Me.lblAverage.Size = New System.Drawing.Size(107, 16)
         Me.lblAverage.TabIndex = 4
@@ -82,7 +82,7 @@ Partial Class frmSummary
         'lblMax
         '
         Me.lblMax.AutoSize = True
-        Me.lblMax.Location = New System.Drawing.Point(272, 178)
+        Me.lblMax.Location = New System.Drawing.Point(303, 173)
         Me.lblMax.Name = "lblMax"
         Me.lblMax.Size = New System.Drawing.Size(89, 16)
         Me.lblMax.TabIndex = 5
@@ -91,7 +91,7 @@ Partial Class frmSummary
         'lblMin
         '
         Me.lblMin.AutoSize = True
-        Me.lblMin.Location = New System.Drawing.Point(272, 220)
+        Me.lblMin.Location = New System.Drawing.Point(303, 215)
         Me.lblMin.Name = "lblMin"
         Me.lblMin.Size = New System.Drawing.Size(81, 16)
         Me.lblMin.TabIndex = 6
@@ -100,7 +100,7 @@ Partial Class frmSummary
         'lblClosing
         '
         Me.lblClosing.AutoSize = True
-        Me.lblClosing.Location = New System.Drawing.Point(272, 258)
+        Me.lblClosing.Location = New System.Drawing.Point(303, 253)
         Me.lblClosing.Name = "lblClosing"
         Me.lblClosing.Size = New System.Drawing.Size(105, 16)
         Me.lblClosing.TabIndex = 7
@@ -109,7 +109,7 @@ Partial Class frmSummary
         'lblTotalPayment
         '
         Me.lblTotalPayment.AutoSize = True
-        Me.lblTotalPayment.Location = New System.Drawing.Point(467, 93)
+        Me.lblTotalPayment.Location = New System.Drawing.Point(622, 88)
         Me.lblTotalPayment.Name = "lblTotalPayment"
         Me.lblTotalPayment.Size = New System.Drawing.Size(63, 16)
         Me.lblTotalPayment.TabIndex = 8
@@ -118,7 +118,7 @@ Partial Class frmSummary
         'lblAveragePayment
         '
         Me.lblAveragePayment.AutoSize = True
-        Me.lblAveragePayment.Location = New System.Drawing.Point(467, 136)
+        Me.lblAveragePayment.Location = New System.Drawing.Point(622, 131)
         Me.lblAveragePayment.Name = "lblAveragePayment"
         Me.lblAveragePayment.Size = New System.Drawing.Size(63, 16)
         Me.lblAveragePayment.TabIndex = 9
@@ -127,7 +127,7 @@ Partial Class frmSummary
         'lblMaxPayment
         '
         Me.lblMaxPayment.AutoSize = True
-        Me.lblMaxPayment.Location = New System.Drawing.Point(467, 178)
+        Me.lblMaxPayment.Location = New System.Drawing.Point(622, 173)
         Me.lblMaxPayment.Name = "lblMaxPayment"
         Me.lblMaxPayment.Size = New System.Drawing.Size(63, 16)
         Me.lblMaxPayment.TabIndex = 10
@@ -136,7 +136,7 @@ Partial Class frmSummary
         'lblMinPayment
         '
         Me.lblMinPayment.AutoSize = True
-        Me.lblMinPayment.Location = New System.Drawing.Point(467, 220)
+        Me.lblMinPayment.Location = New System.Drawing.Point(622, 215)
         Me.lblMinPayment.Name = "lblMinPayment"
         Me.lblMinPayment.Size = New System.Drawing.Size(63, 16)
         Me.lblMinPayment.TabIndex = 11
@@ -145,7 +145,7 @@ Partial Class frmSummary
         'lblClosingAmount
         '
         Me.lblClosingAmount.AutoSize = True
-        Me.lblClosingAmount.Location = New System.Drawing.Point(467, 258)
+        Me.lblClosingAmount.Location = New System.Drawing.Point(734, 253)
         Me.lblClosingAmount.Name = "lblClosingAmount"
         Me.lblClosingAmount.Size = New System.Drawing.Size(63, 16)
         Me.lblClosingAmount.TabIndex = 12
@@ -182,7 +182,7 @@ Partial Class frmSummary
         'lblStatus
         '
         Me.lblStatus.AutoSize = True
-        Me.lblStatus.Location = New System.Drawing.Point(272, 310)
+        Me.lblStatus.Location = New System.Drawing.Point(303, 305)
         Me.lblStatus.Name = "lblStatus"
         Me.lblStatus.Size = New System.Drawing.Size(137, 16)
         Me.lblStatus.TabIndex = 16
@@ -191,15 +191,15 @@ Partial Class frmSummary
         'chkLstTransaction
         '
         Me.chkLstTransaction.FormattingEnabled = True
-        Me.chkLstTransaction.Location = New System.Drawing.Point(59, 93)
+        Me.chkLstTransaction.Location = New System.Drawing.Point(12, 88)
         Me.chkLstTransaction.Name = "chkLstTransaction"
-        Me.chkLstTransaction.Size = New System.Drawing.Size(148, 208)
+        Me.chkLstTransaction.Size = New System.Drawing.Size(285, 242)
         Me.chkLstTransaction.TabIndex = 17
         '
         'lblStatusAmount
         '
         Me.lblStatusAmount.AutoSize = True
-        Me.lblStatusAmount.Location = New System.Drawing.Point(467, 310)
+        Me.lblStatusAmount.Location = New System.Drawing.Point(528, 305)
         Me.lblStatusAmount.Name = "lblStatusAmount"
         Me.lblStatusAmount.Size = New System.Drawing.Size(146, 16)
         Me.lblStatusAmount.TabIndex = 18
@@ -208,7 +208,7 @@ Partial Class frmSummary
         'lblTotalReceipt
         '
         Me.lblTotalReceipt.AutoSize = True
-        Me.lblTotalReceipt.Location = New System.Drawing.Point(588, 93)
+        Me.lblTotalReceipt.Location = New System.Drawing.Point(494, 88)
         Me.lblTotalReceipt.Name = "lblTotalReceipt"
         Me.lblTotalReceipt.Size = New System.Drawing.Size(63, 16)
         Me.lblTotalReceipt.TabIndex = 19
@@ -217,7 +217,7 @@ Partial Class frmSummary
         'lblAverageReceipt
         '
         Me.lblAverageReceipt.AutoSize = True
-        Me.lblAverageReceipt.Location = New System.Drawing.Point(588, 136)
+        Me.lblAverageReceipt.Location = New System.Drawing.Point(494, 131)
         Me.lblAverageReceipt.Name = "lblAverageReceipt"
         Me.lblAverageReceipt.Size = New System.Drawing.Size(63, 16)
         Me.lblAverageReceipt.TabIndex = 20
@@ -226,7 +226,7 @@ Partial Class frmSummary
         'lblMaxReceipt
         '
         Me.lblMaxReceipt.AutoSize = True
-        Me.lblMaxReceipt.Location = New System.Drawing.Point(588, 178)
+        Me.lblMaxReceipt.Location = New System.Drawing.Point(494, 173)
         Me.lblMaxReceipt.Name = "lblMaxReceipt"
         Me.lblMaxReceipt.Size = New System.Drawing.Size(63, 16)
         Me.lblMaxReceipt.TabIndex = 21
@@ -235,7 +235,7 @@ Partial Class frmSummary
         'lblMinReceipt
         '
         Me.lblMinReceipt.AutoSize = True
-        Me.lblMinReceipt.Location = New System.Drawing.Point(588, 220)
+        Me.lblMinReceipt.Location = New System.Drawing.Point(494, 215)
         Me.lblMinReceipt.Name = "lblMinReceipt"
         Me.lblMinReceipt.Size = New System.Drawing.Size(63, 16)
         Me.lblMinReceipt.TabIndex = 22
@@ -244,7 +244,7 @@ Partial Class frmSummary
         'lblTotalAll
         '
         Me.lblTotalAll.AutoSize = True
-        Me.lblTotalAll.Location = New System.Drawing.Point(703, 93)
+        Me.lblTotalAll.Location = New System.Drawing.Point(734, 88)
         Me.lblTotalAll.Name = "lblTotalAll"
         Me.lblTotalAll.Size = New System.Drawing.Size(63, 16)
         Me.lblTotalAll.TabIndex = 23
@@ -253,7 +253,7 @@ Partial Class frmSummary
         'lblAverageAll
         '
         Me.lblAverageAll.AutoSize = True
-        Me.lblAverageAll.Location = New System.Drawing.Point(703, 136)
+        Me.lblAverageAll.Location = New System.Drawing.Point(734, 131)
         Me.lblAverageAll.Name = "lblAverageAll"
         Me.lblAverageAll.Size = New System.Drawing.Size(63, 16)
         Me.lblAverageAll.TabIndex = 24
@@ -262,7 +262,7 @@ Partial Class frmSummary
         'lblMaxAll
         '
         Me.lblMaxAll.AutoSize = True
-        Me.lblMaxAll.Location = New System.Drawing.Point(703, 178)
+        Me.lblMaxAll.Location = New System.Drawing.Point(734, 173)
         Me.lblMaxAll.Name = "lblMaxAll"
         Me.lblMaxAll.Size = New System.Drawing.Size(63, 16)
         Me.lblMaxAll.TabIndex = 25
@@ -271,7 +271,7 @@ Partial Class frmSummary
         'lblMinAll
         '
         Me.lblMinAll.AutoSize = True
-        Me.lblMinAll.Location = New System.Drawing.Point(703, 220)
+        Me.lblMinAll.Location = New System.Drawing.Point(734, 215)
         Me.lblMinAll.Name = "lblMinAll"
         Me.lblMinAll.Size = New System.Drawing.Size(63, 16)
         Me.lblMinAll.TabIndex = 26
@@ -280,7 +280,7 @@ Partial Class frmSummary
         'lblPayment
         '
         Me.lblPayment.AutoSize = True
-        Me.lblPayment.Location = New System.Drawing.Point(468, 52)
+        Me.lblPayment.Location = New System.Drawing.Point(623, 48)
         Me.lblPayment.Name = "lblPayment"
         Me.lblPayment.Size = New System.Drawing.Size(60, 16)
         Me.lblPayment.TabIndex = 27
@@ -289,7 +289,7 @@ Partial Class frmSummary
         'lblReceipt
         '
         Me.lblReceipt.AutoSize = True
-        Me.lblReceipt.Location = New System.Drawing.Point(592, 53)
+        Me.lblReceipt.Location = New System.Drawing.Point(498, 48)
         Me.lblReceipt.Name = "lblReceipt"
         Me.lblReceipt.Size = New System.Drawing.Size(54, 16)
         Me.lblReceipt.TabIndex = 28
@@ -298,7 +298,7 @@ Partial Class frmSummary
         'lblAll
         '
         Me.lblAll.AutoSize = True
-        Me.lblAll.Location = New System.Drawing.Point(723, 53)
+        Me.lblAll.Location = New System.Drawing.Point(754, 48)
         Me.lblAll.Name = "lblAll"
         Me.lblAll.Size = New System.Drawing.Size(22, 16)
         Me.lblAll.TabIndex = 29
@@ -311,7 +311,7 @@ Partial Class frmSummary
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.LightGray
         Me.CancelButton = Me.btnClear
-        Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.ClientSize = New System.Drawing.Size(846, 450)
         Me.Controls.Add(Me.lblAll)
         Me.Controls.Add(Me.lblReceipt)
         Me.Controls.Add(Me.lblPayment)
